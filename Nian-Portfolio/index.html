@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>流動的靜謐 Flowing Silence - Interior Design Portfolio</title>
+    <style>
+        /* --- 基礎設定 --- */
+        :root {
+            --bg-color: #F5F2EC; /* 溫潤的米色背景 */
+            --text-main: #333333;
+            --text-sub: #7A7A7A;
+            --accent-color: #A89F91;
+            --font-serif: "Times New Roman", serif;
+            --font-sans: "Helvetica Neue", Arial, "Microsoft JhengHei", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 4px;
+        }
+
+        /* --- 排版容器 --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 120px;
+        }
+
+        /* --- 文字樣式 --- */
+        h1, h2, h3 {
+            font-family: var(--font-serif);
+            font-weight: 400;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            border-left: 3px solid var(--accent-color);
+            padding-left: 15px;
+            color: var(--text-main);
+        }
+
+        .text-content {
+            margin-bottom: 2rem;
+        }
+
+        .text-content p {
+            margin-bottom: 1rem;
+            color: var(--text-sub);
+            font-size: 1rem;
+            text-align: justify;
+        }
+
+        .en-text {
+            font-size: 0.9rem;
+            font-style: italic;
+            opacity: 0.8;
+            margin-top: 0.5rem;
+        }
+
+        /* --- Hero Header --- */
+        header {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            opacity: 0;
+            animation: fadeIn 2s ease forwards;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-sub);
+            letter-spacing: 1px;
+        }
+
+        /* --- Grid Layouts --- */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .full-width-img {
+            width: 100%;
+            height: 60vh;
+            object-fit: cover;
+            margin-bottom: 30px;
+        }
+
+        /* --- Mobile Responsive --- */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            section { margin-bottom: 80px; }
+            .grid-2, .grid-3 {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .full-width-img { height: 40vh; }
+            
+            /* 手機版讓文字在圖片下方 */
+            .order-mobile-text-last .text-content {
+                order: 2;
+            }
+            .order-mobile-text-last .img-wrapper {
+                order: 1;
+            }
+        }
+
+        /* --- Animations --- */
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        .fade-in-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 50px 0;
+            border-top: 1px solid #ddd;
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: var(--text-sub);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Flowing Silence</h1>
+        <p>流動的靜謐 — 圓融與光影的私宅敘事</p>
+    </header>
+
+    <div class="container">
+
+        <section class="fade-in-scroll">
+            <img src="1D4A7044-Pano.jpg" alt="Panorama View" class="full-width-img">
+            <div class="grid-2">
+                <div class="text-content">
+                    <h2 class="section-title">01. 設計概述</h2>
+                    <p>本案旨在為居者於喧囂都市中構築一方心靈庇護所。摒棄繁複裝飾，我們以「流動性」與「包容感」為敘事主軸。透過弧線語彙與原始肌理，模糊空間生硬邊界，讓居家生活回歸最純粹的舒適與寧靜。</p>
+                    <div class="en-text">
+                        Project Core: A sanctuary of "Warm Minimalism" in the urban jungle. By utilizing fluid curves and natural textures, we blur the rigid boundaries of space.
+                    </div>
+                </div>
+                <div class="img-wrapper">
+                    <img src="1D4A7016.jpg" alt="Reading at dining table">
+                </div>
+            </div>
+        </section>
+
+        <section class="fade-in-scroll">
+            <div class="grid-2 order-mobile-text-last">
+                <div class="img-wrapper">
+                    <img src="1D4A7055.jpg" alt="Living Room View" style="margin-bottom: 20px;">
+                    <img src="1D4A7030.jpg" alt="Dining Lights Detail">
+                </div>
+                <div class="text-content">
+                    <h2 class="section-title">02. 公共領域：圓融的儀式</h2>
+                    <p>開放式的客餐廳設計消弭了尖銳直角。從牆面轉角的弧度過渡，到 Camaleonda 風格模組沙發的圓潤輪廓，線條在空間中自由漫步。大面積柔光百葉窗簾將直射陽光轉化為朦朧漫射光，賦予空間如宣紙般通透的質感。</p>
+                    <div class="en-text">
+                        The Ritual of Gathering: The open-plan design eliminates sharp angles. Soft curves guide the visual flow from the architectural structure to the furniture contours.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="fade-in-scroll">
+            <div class="text-content" style="max-width: 800px; margin: 0 auto 40px auto; text-align: center;">
+                <h2 class="section-title" style="border-left: none; display: inline-block; border-bottom: 2px solid var(--accent-color);">03. 焦點與工藝</h2>
+                <p style="text-align: center;">餐廳天花板運用多層次同心圓穹頂，飾以仿古金箔質感塗料，在光線折射下呈現低調奢華肌理。新增設的吧台區域，以金屬光澤暖色背板結合間接照明，不僅是功能區，更是展示居者品味的精緻櫥窗。</p>
+            </div>
+            <div class="grid-2">
+                <img src="1D4A7070.jpg" alt="Ceiling Gold Foil Detail">
+                <img src="1D4A7078.jpg" alt="Bar Area Detail">
+            </div>
+        </section>
+
+        <section class="fade-in-scroll">
+            <div class="grid-2">
+                <div class="text-content">
+                    <h2 class="section-title">04. 極簡中的細節</h2>
+                    <p>極簡並非空無一物，而是將複雜隱藏。頂天立地的木質拉門摒棄外凸把手，改用內凹圓形暗扣，維持立面極致平整。牆面預留的藝術壁龕（Niche），在聚光燈下讓簡單的陶藝品成為空間主角，展現「留白」的美學力量。</p>
+                    <div class="en-text">
+                        Hidden Details: Minimalism is about hiding complexity. From the recessed door handles to the art niches, every detail serves a purpose.
+                    </div>
+                </div>
+                <div class="img-wrapper">
+                    <img src="1D4A7067.jpg" alt="Niche Detail" style="margin-bottom: 20px;">
+                    <img src="1D4A7102.jpg" alt="Door Handle Detail">
+                </div>
+            </div>
+        </section>
+
+        <section class="fade-in-scroll">
+            <h2 class="section-title">05. 私密領域：溫柔的變奏</h2>
+            <div class="text-content">
+                <p>步入私領域，設計語言轉為細膩溫軟。床頭牆面採用乾燥玫瑰粉的絲絨條紋軟包，搭配藍白格紋床架，以幾何撞色注入時尚趣味。休憩角落大膽選用草綠色懶人沙發，暗示了居者內心豐富的性格層面。</p>
+            </div>
+            <div class="grid-3">
+                <img src="1D4A7137.jpg" alt="Pink Headboard">
+                <img src="1D4A7142.jpg" alt="Green Beanbag">
+                <img src="1D4A7151.jpg" alt="Bedroom Full View">
+            </div>
+        </section>
+
+        <section class="fade-in-scroll">
+            <div style="position: relative;">
+                <img src="1D4A7021.jpg" alt="Mood Shot" style="width: 100%; filter: brightness(0.9);">
+                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: white; width: 80%;">
+                    <h2 style="font-size: 2.5rem; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">光，是時間的刻度</h2>
+                    <p style="font-size: 1.2rem; color: #fff; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">Light as the Measure of Time</p>
+                </div>
+            </div>
+            <div class="text-content" style="margin-top: 40px; text-align: center;">
+                <p style="text-align: center;">從公領域的大氣開闊，到私領域的細膩溫軟，我們通過材質冷暖與線條曲直的交織，打造了一個動靜皆宜的理想家屋。</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Interior Design Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // 簡單的滾動淡入效果腳本
+        document.addEventListener("DOMContentLoaded", function() {
+            const elements = document.querySelectorAll(".fade-in-scroll");
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            elements.forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
